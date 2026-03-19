@@ -22,3 +22,9 @@ out/
 gradlew.bat
 settings.gradle
 gradle/
+
+.env
+*.properties
+.idea
+target/
+##Этот код говорит о том, что эти файлы НЕ нужно загружать в GitHub, содержат секретные данные”###
